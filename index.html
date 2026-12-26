@@ -19,6 +19,113 @@
 @media(max-width:1000px){.head-main{grid-template-columns:170px minmax(0,1fr) 132px;gap:15px;min-height:70px}.brand-name{font-size:33px}.brand-mark{font-size:38px}.icon-btn{min-width:55px}.nav{gap:21px}.category-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.category-name{padding:10px 7px;font-size:11px}.products{gap:12px}.product-info{padding:11px}.product-info h3{font-size:22px}}
 @media(max-width:700px){html{scroll-padding-top:140px}.container{width:92%}.announcement{padding:7px 5px;font-size:10px}.head-main{display:grid;grid-template-columns:1fr 126px;gap:8px;min-height:0;padding:10px 0 9px}.brand-name{font-size:34px}.brand-name small{font-size:8px;letter-spacing:.13em;margin-top:5px}.brand-mark{font-size:36px}.actions{grid-column:2;grid-row:1;gap:2px}.icon-btn{min-height:43px;min-width:51px}.icon-btn small{font-size:9px}.icon-btn .cart-count{right:4px}.search{grid-column:1/-1;min-height:38px}.search input{padding:8px 12px;font-size:12px}.search button{width:42px}.nav{min-height:37px;gap:19px}.nav button{padding:10px 0;font-size:11px}.hero{min-height:430px;background-position:64% center;align-items:flex-end}.hero:before{background:linear-gradient(90deg,#2b1334e9,#2a123f9e 58%,#31194338),linear-gradient(0deg,#301437be,transparent 70%)}.hero-content{padding:44px 0 46px}.hero-copy{max-width:77%}.hero h1{font-size:clamp(48px,10vw,67px);margin:14px 0}.hero p{font-size:12px;line-height:1.6;margin-bottom:20px;max-width:250px}.hero-tag{font-size:10px;letter-spacing:.08em}.hero-mascot{right:-6%;bottom:0;width:37%;min-width:112px;z-index:2}.candles{left:auto;right:32%;bottom:8px;transform:scale(.76);transform-origin:bottom right}.smoke{left:auto;right:4%;width:160px}.hero .btn-primary{position:relative;z-index:5}.section{padding:30px 0}.section-heading{margin-bottom:18px;align-items:flex-start;flex-wrap:wrap}.section-heading h2{font-size:35px}.section-heading p{font-size:11px}.category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.category-card .art{aspect-ratio:1.28}.category-name{font-size:10px;padding:9px 6px}.category-name i{font-size:12px}.shop-section .section{padding:28px 0 38px}.controls{width:100%;justify-content:space-between;gap:6px}.sort{font-size:11px;gap:4px}.sort select,.category-select{font-size:11px;padding:8px 4px;max-width:150px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 9px}.product-info{padding:11px 9px}.product-info h3{font-size:23px;min-height:44px;margin:5px 0 4px}.product-info small{font-size:9px}.product-info p{font-size:10px;min-height:34px;margin-bottom:9px}.product-price{font-size:14px;margin-bottom:9px}.favorite{width:32px;height:32px;right:6px;top:6px;font-size:20px}.buy{font-size:10px;padding:7px 2px;min-height:35px}.detail-btn{min-width:27px;height:35px;font-size:15px}.product-actions{gap:4px}.about{padding:35px 0}.about-inner{grid-template-columns:1fr;gap:24px}.about h2{font-size:38px}.footer-main{flex-direction:column;gap:18px}.footer-links{gap:13px;font-size:11px}.footer-end{flex-wrap:wrap;gap:8px}.modal{grid-template-columns:1fr;max-width:365px}.modal-photo{aspect-ratio:1.25}.modal-body{padding:20px}.modal-body h2{font-size:35px;margin:8px 0}.modal-body p{font-size:12px;margin:8px 0 12px}.checkout{display:block;max-width:350px;padding:23px}.checkout h2{font-size:31px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Mobile-first refinements: keep the desktop storefront unchanged. */
+:root{--sheet-1:url('assets/products.jpg');--sheet-2:url('assets/rituais.jpg')}
+.hero.is-offscreen .particle,.hero.is-offscreen .smoke span,.hero.is-offscreen .flame,.hero.is-offscreen .hero-mascot{animation-play-state:paused}
+@media(max-width:700px){
+  :root{--sheet-1:url('assets/products-mobile.webp');--sheet-2:url('assets/rituais-mobile.webp')}
+  html{scroll-padding-top:132px}
+  body{font-size:14px}
+  button,a,input,select{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+  .container,.hero-content{width:calc(100% - 28px)}
+  .announcement{padding:6px 8px;font-size:10px;line-height:1.25}
+  .head-main{grid-template-columns:minmax(0,1fr) auto;gap:7px;padding:8px 0}
+  .brand{gap:5px;max-width:100%}
+  .brand-name{font-size:31px;white-space:nowrap}
+  .brand-name small{font-size:7px;letter-spacing:.12em;margin-top:4px}
+  .brand-mark{font-size:32px}
+  .actions{gap:3px}
+  .icon-btn{min-width:48px;min-height:44px}
+  .icon-btn small{font-size:9px;line-height:1.15}
+  .cart-count{right:5px}
+  .search{min-height:42px}
+  .search input{padding:9px 10px;font-size:16px;line-height:1.15}
+  .search input::placeholder{font-size:13px}
+  .search button{width:46px;min-height:42px}
+  .nav{min-height:38px;gap:19px;padding:0 1px;scroll-snap-type:x proximity;overscroll-behavior-x:contain}
+  .nav button{font-size:11px;min-height:40px;padding:11px 0;scroll-snap-align:start;flex-shrink:0}
+  .hero{min-height:338px;height:clamp(338px,45vh,380px);height:clamp(338px,45svh,380px);background-image:url('assets/hero-mobile.webp');background-position:69% 50%}
+  .hero:before{background:linear-gradient(90deg,#291134ed 0%,#31163ac2 47%,#35193c39 100%),linear-gradient(0deg,#3014378f,transparent 70%)}
+  .hero-content{padding:28px 0 29px}
+  .hero-copy{max-width:77%}
+  .hero-tag{font-size:9px;letter-spacing:.07em}
+  .hero h1{font-size:clamp(43px,10.7vw,70px);line-height:.89;margin:12px 0}
+  .hero p{font-size:12px;line-height:1.55;margin:0 0 17px;max-width:245px}
+  .hero .btn-primary{min-height:44px;padding:11px 13px;font-size:12px;gap:7px}
+  .hero-mascot{right:-3%;bottom:-1px;width:34%;min-width:107px;max-width:180px}
+  .hero-mascot img{max-height:250px}
+  .candles{right:31%;bottom:6px;transform:scale(.68)}
+  .particle:nth-child(n+10),.smoke span:nth-child(n+3){display:none}
+  .smoke{filter:blur(9px);width:135px;height:210px}
+  .section{padding:26px 0}
+  .section-heading{margin-bottom:15px;gap:9px}
+  .section-heading h2{font-size:33px}
+  .section-heading p{margin-top:5px}
+  .category-grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:clamp(107px,30vw,155px);gap:9px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;padding:0 0 9px;scrollbar-width:thin;scrollbar-color:#a87aaa transparent}
+  .category-card{scroll-snap-align:start;display:flex;flex-direction:column}
+  .category-card .art{aspect-ratio:1.18}
+  .category-name{min-height:43px;flex:1;display:flex;align-items:center;font-size:11px;line-height:1.25;padding:8px 7px}
+  .shop-section .section{padding:26px 0 33px}
+  .controls{gap:8px;align-items:center;display:grid;grid-template-columns:1fr 1fr;min-width:0}
+  .controls .category-select{width:100%;min-width:0;max-width:none;min-height:42px;padding:8px;font-size:12px}
+  .sort{display:flex;gap:5px;justify-content:flex-end;min-width:0;font-size:11px}
+  .sort select{min-width:0;max-width:100%;width:100%;min-height:42px;padding:8px 3px;font-size:12px}
+  .product-grid{gap:11px 9px}
+  .product{border-radius:4px}
+  .product-info{padding:10px 9px 11px}
+  .product-info h3{font-size:22px;line-height:1.01;min-height:43px;margin:5px 0 4px;overflow-wrap:anywhere}
+  .product-info p{font-size:11px;line-height:1.4;margin:0 0 9px;min-height:31px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .product-info small{font-size:9px}
+  .product-price{font-size:15px;margin-bottom:10px}
+  .product-actions{gap:4px}
+  .buy{min-height:44px;font-size:11px;line-height:1.2;padding:8px 4px;white-space:normal}
+  .detail-btn{display:none}
+  .favorite{width:42px;height:42px;right:4px;top:4px;font-size:22px;background:#f3e5f2eb}
+  .btn-outline{min-height:44px}
+  .about{padding:30px 0}
+  .about-inner{gap:20px}
+  .about h2{font-size:35px}
+  .footer{padding:27px 0 calc(22px + env(safe-area-inset-bottom,0px))}
+  .footer-links{gap:18px}
+  .drawer{width:100%;max-width:none;height:100dvh;overscroll-behavior:contain}
+  .drawer-head{padding:13px 16px;min-height:61px}
+  .drawer-head h2{font-size:30px}
+  .drawer-body{padding:10px 16px;overscroll-behavior-y:contain}
+  .drawer-foot{padding:15px 16px calc(16px + env(safe-area-inset-bottom,0px))}
+  .drawer-foot .btn-primary{min-height:48px}
+  .cart-row{grid-template-columns:69px minmax(0,1fr) auto;gap:9px}
+  .thumb{width:69px}
+  .cart-row h3{font-size:21px}
+  .qty button{width:36px;height:36px}
+  .row-right button{min-height:32px;padding:5px 0}
+  .close{min-width:44px;min-height:44px;display:grid;place-items:center}
+  .modal{top:auto;bottom:0;left:0;right:0;width:100%;max-width:100%;max-height:92vh;max-height:92dvh;border:0;border-radius:13px 13px 0 0;transform:translateY(105%);transition:transform .28s ease,visibility .28s,opacity .28s;overscroll-behavior-y:contain}
+  .modal.open{transform:translateY(0)}
+  .modal-photo{aspect-ratio:1.3;max-height:43vh;max-height:43dvh}
+  .modal-body{padding:18px 18px calc(20px + env(safe-area-inset-bottom,0px))}
+  .modal-body h2{font-size:34px}
+  .modal-body p{font-size:13px}
+  .modal-body .btn-primary,.checkout .btn-primary{min-height:48px}
+  .sizes button{min-width:44px;min-height:44px;padding:10px 13px}
+  .checkout{padding:23px 18px calc(20px + env(safe-area-inset-bottom,0px))}
+  .toast{bottom:calc(15px + env(safe-area-inset-bottom,0px));max-width:calc(100% - 28px);width:max-content}
+}
+@media(max-width:360px){
+  .container,.hero-content{width:calc(100% - 22px)}
+  .hero h1{font-size:43px}
+  .hero{min-height:330px}
+  .hero-copy{max-width:83%}
+  .hero p{max-width:223px}
+  .hero-mascot{width:33%;right:-4%}
+  .product-grid{gap:9px 7px}
+  .product-info{padding:9px 7px}
+  .product-info h3{font-size:20px;min-height:40px}
+  .product-info p{font-size:10px}
+  .product-price{font-size:14px}
+  .buy{font-size:10px}
+}
+@media(hover:none){.product:hover,.category-card:hover,.btn-primary:hover{transform:none}.product:hover .product-image .art{transform:none}}
+
 </style>
 </head>
 <body>
@@ -34,7 +141,7 @@
 </section>
 <section class="section container" id="categorias"><div class="section-heading"><div><h2>Compre por categoria</h2><p>Encontre o que combina com você.</p></div></div><div class="category-grid" id="categoryGrid"></div></section>
 <section class="shop-section" id="loja"><div class="section container"><div class="section-heading"><div><h2 id="shopTitle">Todos os produtos</h2><span class="count-info" id="resultsCount"></span></div><div class="controls"><select class="category-select" id="categorySelect" aria-label="Filtrar categoria"></select><label class="sort">Ordenar: <select id="sortSelect"><option value="featured">Destaques</option><option value="low">Menor preço</option><option value="high">Maior preço</option><option value="name">Nome A–Z</option></select></label></div></div><div class="product-grid" id="productGrid" aria-live="polite"></div><div class="section-bottom" id="moreArea" hidden><button class="btn-outline" id="moreBtn">Ver mais produtos</button></div></div></section>
-<section class="about" id="sobre"><div class="container about-inner"><div class="about-img"><div class="art" style="--sheet:url('assets/rituais.jpg');--pos:50% 50%" role="img" aria-label="Bola de cristal em um altar roxo"></div></div><div><h2>Tainá, uma loja para quem ama o misterioso.</h2><p>Uma seleção de moda gótica, joias, cristais e objetos místicos — em tons que vão do roxo mais profundo ao vinho mais intenso.</p><button class="btn-primary" data-category="Todos">Conheça a coleção</button></div></div></section>
+<section class="about" id="sobre"><div class="container about-inner"><div class="about-img"><div class="art" style="--sheet:var(--sheet-2);--pos:50% 50%" role="img" aria-label="Bola de cristal em um altar roxo"></div></div><div><h2>Tainá, uma loja para quem ama o misterioso.</h2><p>Uma seleção de moda gótica, joias, cristais e objetos místicos — em tons que vão do roxo mais profundo ao vinho mais intenso.</p><button class="btn-primary" data-category="Todos">Conheça a coleção</button></div></div></section>
 </main>
 <footer class="footer"><div class="container"><div class="footer-main"><div><a href="#" class="brand"><span class="brand-mark">☾</span><span class="brand-name">Tainá<small>MODA GÓTICA & MÍSTICA</small></span></a><p>Catálogo ilustrativo, criado para demonstrar a experiência de uma boutique online.</p></div><div class="footer-links"><a href="#categorias">Categorias</a><button data-category="Todos">Produtos</button><button data-category="Favoritos">Favoritos</button><a href="#sobre">Sobre a loja</a></div></div><div class="footer-end"><span>© 2026 Tainá</span><span>Site demonstrativo · Sem pagamentos reais</span></div></div></footer>
 <div class="scrim" id="scrim"></div>
@@ -64,7 +171,7 @@ const catalog=[
 {id:18,name:"Grimório da Meia-Noite",cat:"Decoração",price:89.90,pos:"100% 100%",sheet:2,desc:"Caderno em veludo roxo com fecho decorativo.",detail:"Caderno de inspiração vintage para anotações, desenhos ou decoração de ambientes."}
 ];
 const cats=[["Roupas",1],["Joias e acessórios",3],["Cristais",6],["Incensos",5],["Velas",10],["Tarôs",11],["Amuletos",12],["Bolsas",13],["Decoração",14]];
-const $=id=>document.getElementById(id),byId=id=>catalog.find(p=>p.id===id),money=value=>value.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}),sheet=p=>p.sheet===1?"assets/products.jpg":"assets/rituais.jpg",art=p=>"--sheet:url('"+sheet(p)+"');--pos:"+p.pos;
+const $=id=>document.getElementById(id),byId=id=>catalog.find(p=>p.id===id),money=value=>value.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}),art=p=>"--sheet:var(--sheet-"+p.sheet+");--pos:"+p.pos;
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}},normalize=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 let cart=read("taina-cart-v1",[]),favorites=read("taina-favorites-v1",[]),category="Todos",query="",sort="featured",limit=12,activeOverlay=null,lastFocus=null,chosen=null,size="",timer;
 cart=Array.isArray(cart)?cart.filter(c=>c&&byId(c.id)&&Number.isInteger(c.qty)&&c.qty>0):[];favorites=Array.isArray(favorites)?favorites.filter(id=>byId(id)):[];
@@ -87,6 +194,7 @@ document.addEventListener("click",e=>{const t=e.target.closest("button,[data-det
 $("scrim").onclick=closeOverlay;$("cartNav").onclick=()=>{renderCart();openOverlay($("cartDrawer"))};$("favoriteNav").onclick=()=>chooseCategory("Favoritos");$("addModal").onclick=()=>{if(chosen)add(chosen.id,size)};$("checkoutBtn").onclick=checkout;$("confirmCheckout").onclick=()=>{cart=[];save("taina-cart-v1",cart);renderCart();closeOverlay();notify("Pedido demonstrativo confirmado! Nenhum pagamento foi realizado.")};$("categorySelect").onchange=e=>chooseCategory(e.target.value,false);$("sortSelect").onchange=e=>{sort=e.target.value;renderProducts()};$("moreBtn").onclick=()=>{limit+=12;renderProducts()};$("searchForm").onsubmit=e=>{e.preventDefault();query=$("searchInput").value.trim();category="Todos";limit=12;renderProducts();scrollShop()};$("searchInput").addEventListener("search",()=>{if(!$("searchInput").value){query="";category="Todos";limit=12;renderProducts()}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeOverlay();if((e.key==="Enter"||e.key===" ")&&e.target.dataset.detail&&e.target.tagName!=="BUTTON"){e.preventDefault();detail(+e.target.dataset.detail)}if(e.key==="Tab"&&activeOverlay){const list=[...activeOverlay.querySelectorAll('button:not([disabled]),input,select,[tabindex="0"]')].filter(el=>el.offsetParent!==null);if(!list.length)return;if(e.shiftKey&&document.activeElement===list[0]){e.preventDefault();list.at(-1).focus()}else if(!e.shiftKey&&document.activeElement===list.at(-1)){e.preventDefault();list[0].focus()}}});
 init();
+if('IntersectionObserver' in window){const hero=document.querySelector('.hero');new IntersectionObserver(entries=>hero.classList.toggle('is-offscreen',!entries[0].isIntersecting),{threshold:0.01}).observe(hero)}
 </script>
 </body>
 </html>
